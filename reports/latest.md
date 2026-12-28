@@ -1,28 +1,28 @@
-# Informe de Ciberinteligencia — 2026-12-27 (UTC)
+# Informe de Ciberinteligencia — 2026-12-28 (UTC)
 
 **TLP:CLEAR**
 
 ## 1. Cabecera
 
-- **Fecha (UTC):** 2026-12-27 12:41:22
+- **Fecha (UTC):** 2026-12-28 15:37:29
 - **Modo del informe:** diferencial
 - **Línea base vigente:** 2026-12-02 01:15:12 UTC
 - **Intervalo real** (difiere entre fuentes):
-  - `cisa-kev`: 24.2 h
-  - `threatfox`: 24.2 h
+  - `cisa-kev`: 26.9 h
+  - `threatfox`: 26.9 h
 - **Fuentes consultadas:** `cisa-kev` (correcta), `threatfox` (correcta)
 
 ## 2. BLUF
 
 **6 vulnerabilidades explotadas activamente vencen su plazo de corrección en los próximos 7 días.** Es lo accionable de este informe; el detalle está en la sección 4.
 
-**Cambio del periodo:** 3156 indicadores nuevos y 58 reaparecidos, y 1474 caídos.
+**Cambio del periodo:** 1527 indicadores nuevos y 25 reaparecidos, y 1964 caídos.
 
-Intervalo real cubierto: difiere entre fuentes — 24.2 h en `cisa-kev`, 24.2 h en `threatfox`.
+Intervalo real cubierto: difiere entre fuentes — 26.9 h en `cisa-kev`, 26.9 h en `threatfox`.
 
 ## 3. Juicios clave
 
-- **80 de las 110 familias observadas** no tienen entrada en ATT&CK. Es **posible** que esa parte del panorama activo corresponda a crimeware commodity, que el catálogo describe peor que el instrumental dirigido. *(confianza: media — medición propia sobre un catálogo con sesgo de cobertura conocido)*
+- **74 de las 108 familias observadas** no tienen entrada en ATT&CK. Es **posible** que esa parte del panorama activo corresponda a crimeware commodity, que el catálogo describe peor que el instrumental dirigido. *(confianza: media — medición propia sobre un catálogo con sesgo de cobertura conocido)*
 
 ## 4. Vulnerabilidades explotadas activamente incorporadas en este periodo o con plazo próximo
 
@@ -43,39 +43,39 @@ El uso conocido en campañas de ransomware lo declara CISA. Las de plazo dentro 
 
 ### Familias con mayor variación
 
-*Las familias se observan en la ventana de 5 días que termina en 2026-12-27 12:41 UTC. La variación compara ese agregado con el de la ejecución anterior.*
+*Las familias se observan en la ventana de 5 días que termina en 2026-12-28 15:37 UTC. La variación compara ese agregado con el de la ejecución anterior.*
 
 | Familia | Variación de indicadores |
 |---|---|
-| `Unknown malware` | +1963 |
-| `js.iclickfix` | -211 |
-| `unknown_stealer` | -83 |
-| `win.vidar` | -31 |
-| `win.bundestrojaner` | -28 |
-| `win.vshell` | +27 |
-| `win.njrat` | +26 |
-| `py.stealler` | +24 |
-| `win.sidewinder` | -24 |
-| `js.clearfake` | -22 |
+| `Unknown malware` | -471 |
+| `win.zstealer` | -210 |
+| `elf.mirai` | +161 |
+| `unknown_loader` | +86 |
+| `win.vidar` | +54 |
+| `win.valley_rat` | -50 |
+| `elf.mozi` | +31 |
+| `js.iclickfix` | +31 |
+| `win.remcos` | +19 |
+| `unknown_stealer` | -18 |
 
 ### Técnicas ATT&CK derivadas (unidad: **familia**; denominador: familias observadas)
 
-De las **110 familias observadas**, **25** tienen entrada en ATT&CK. El porcentaje de cada técnica es la proporción de familias observadas cuyo mapeo la incluye, sobre el total de **110 familias observadas**.
+De las **108 familias observadas**, **29** tienen entrada en ATT&CK. El porcentaje de cada técnica es la proporción de familias observadas cuyo mapeo la incluye, sobre el total de **108 familias observadas**.
 
 **Los porcentajes no suman 100:** una familia emplea varias técnicas.
 
 | Técnica | Familias | Proporción |
 |---|---|---|
-| `T1105` Ingress Tool Transfer | 20 de las 110 familias observadas | 18% |
-| `T1082` System Information Discovery | 16 de las 110 familias observadas | 14% |
-| `T1140` Deobfuscate/Decode Files or Information | 13 de las 110 familias observadas | 11% |
-| `T1113` Screen Capture | 13 de las 110 familias observadas | 11% |
-| `T1112` Modify Registry | 12 de las 110 familias observadas | 10% |
-| `T1083` File and Directory Discovery | 12 de las 110 familias observadas | 10% |
-| `T1033` System Owner/User Discovery | 11 de las 110 familias observadas | 10% |
-| `T1016` System Network Configuration Discovery | 11 de las 110 familias observadas | 10% |
-| `T1005` Data from Local System | 10 de las 110 familias observadas | 9% |
-| `T1057` Process Discovery | 10 de las 110 familias observadas | 9% |
+| `T1105` Ingress Tool Transfer | 23 de las 108 familias observadas | 21% |
+| `T1082` System Information Discovery | 17 de las 108 familias observadas | 15% |
+| `T1140` Deobfuscate/Decode Files or Information | 15 de las 108 familias observadas | 13% |
+| `T1106` Native API | 14 de las 108 familias observadas | 12% |
+| `T1083` File and Directory Discovery | 13 de las 108 familias observadas | 12% |
+| `T1113` Screen Capture | 13 de las 108 familias observadas | 12% |
+| `T1112` Modify Registry | 12 de las 108 familias observadas | 11% |
+| `T1057` Process Discovery | 12 de las 108 familias observadas | 11% |
+| `T1033` System Owner/User Discovery | 12 de las 108 familias observadas | 11% |
+| `T1027` Obfuscated Files or Information | 11 de las 108 familias observadas | 10% |
 
 ### Técnicas ATT&CK inferidas
 
@@ -87,12 +87,12 @@ El catálogo KEV no incorporó entradas en este periodo, de modo que no hay deno
 
 | Tipo | Indicadores |
 |---|---|
-| `domain-name` | 2528 |
-| `file-md5` | 243 |
-| `file-sha1` | 238 |
-| `file-sha256` | 911 |
-| `ipv4-addr` | 5261 |
-| `url` | 1134 |
+| `domain-name` | 2649 |
+| `file-md5` | 157 |
+| `file-sha1` | 152 |
+| `file-sha256` | 1199 |
+| `ipv4-addr` | 4469 |
+| `url` | 1226 |
 
 ## 6. Indicadores destacados
 
@@ -100,21 +100,21 @@ Infraestructura observada de mayor confianza, con los valores **defanged** para 
 
 | Indicador | Tipo | Fuente | Confianza | Familia | Técnicas |
 |---|---|---|---|---|---|
-| `zl87v184[.]aafinamutadi[.]org` | `domain-name` | `threatfox` | 100 | ClearFake | — |
+| `d39ceab4a80dc5646f6aad2925818814ab68958a399061968c016afb5b72619e` | `file-sha256` | `threatfox` | 100 | Unknown malware | — |
 | `e5acc73c4e4a0066ee8076e36c90b2a9018707e1856aa944ab0191632ccdb82b` | `file-sha256` | `threatfox` | 100 | Unknown malware | — |
 | `craw[.]pandoyo[.]cloud` | `domain-name` | `threatfox` | 100 | Unknown malware | — |
 | `aviaryventures[.]top` | `domain-name` | `threatfox` | 100 | ClearFake | — |
 | `47[.]84[.]249[.]161` | `ipv4-addr` | `threatfox` | 100 | Unknown malware | — |
 | `47055fa7a308c3e1dcac3ccb32db8f2128ac3feda2fe08688e74b6f1e80820a2` | `file-sha256` | `threatfox` | 100 | Unknown Stealer | — |
+| `e7599410ae1532c4800c9d348436353bf5dd805ba8bade2b51c380765b3cf196` | `file-sha256` | `threatfox` | 100 | Unknown malware | — |
+| `ce86239c7f4efa2c85c565565bf467efe9977b5241a9b2a009a8f2e28dd83b96` | `file-sha256` | `threatfox` | 100 | Unknown malware | — |
 | `179[.]66[.]156[.]195` | `ipv4-addr` | `threatfox` | 100 | Unknown malware | — |
 | `hxxps://ukrineis[.]great-site[.]net/uploads/` | `url` | `threatfox` | 100 | Unknown malware | — |
 | `4dbe61dae6686d1cd857ba0c9b33c7845f52ba6e132dcf8a363210065d4b818c` | `file-sha256` | `threatfox` | 100 | Unknown malware | — |
+| `4a6b5f38107a3cc75b4026a71241b50deb3138e822c181eb9dff8d50a70f4a30` | `file-sha256` | `threatfox` | 100 | Unknown malware | — |
+| `3a147edba301b85d4a0f8078d74035f2ab2db6ba1ac96daa803dded30f7f047e` | `file-sha256` | `threatfox` | 100 | Unknown malware | — |
 | `artex[.]nniff[.]de` | `domain-name` | `threatfox` | 100 | Unknown malware | — |
-| `artex[.]sbs` | `domain-name` | `threatfox` | 100 | Unknown malware | — |
-| `artex[.]doudouio[.]com` | `domain-name` | `threatfox` | 100 | Unknown malware | — |
-| `game[.]test-access[.]top` | `domain-name` | `threatfox` | 100 | Unknown malware | — |
-| `hxxps://api[.]verify-security[.]cc/api/unlock` | `url` | `threatfox` | 100 | Unknown malware | — |
-| `fj[.]borong4dlink[.]org` | `domain-name` | `threatfox` | 100 | Vidar | — |
+| `61bb6161c26ebefa5bcc339a8b6e6ae38db38061824ba5c73c65cc94f6a3eeca` | `file-sha256` | `threatfox` | 100 | AMOS | — |
 
 ## 7. Recomendaciones y ventanas de decisión
 
@@ -129,7 +129,7 @@ La metodología de mapeo a ATT&CK, con sus dos rutas y sus reglas de abstención
 | Fuente | Estado | Registros | Inválidos | No soportados | Cobertura evaluada |
 |---|---|---|---|---|---|
 | `cisa-kev` | correcta | 0 | 0 | 0 | no |
-| `threatfox` | correcta | 10315 | 0 | 0 | sí |
+| `threatfox` | correcta | 9852 | 0 | 0 | sí |
 
 ### Catálogo ATT&CK
 
@@ -143,15 +143,15 @@ La metodología de mapeo a ATT&CK, con sus dos rutas y sus reglas de abstención
 
 ### Motivos de mapeo ausente, cada uno a su nivel
 
-**Nivel familia** — denominador: **110 familias observadas**.
+**Nivel familia** — denominador: **108 familias observadas**.
 
-- `ambiguedad_candidatos`: 1 de 110 familias
-- `ambiguedad_origen`: 4 de 110 familias
-- `familia_sin_entrada`: 80 de 110 familias
+- `ambiguedad_candidatos`: 1 de 108 familias
+- `ambiguedad_origen`: 4 de 108 familias
+- `familia_sin_entrada`: 74 de 108 familias
 
-**Nivel indicador** — denominador: **10315 indicadores de ThreatFox**.
+**Nivel indicador** — denominador: **9852 indicadores de ThreatFox**.
 
-- `sin_atribucion`: 7317 de 10315
+- `sin_atribucion`: 6809 de 9852
 
 
 ### Cobertura de la tabla de vectores de explotación
